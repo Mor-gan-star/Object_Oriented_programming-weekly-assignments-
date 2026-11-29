@@ -1,3 +1,9 @@
+/*NAME    : MORGAN NDUNG'U
+   REG No. : CT101/G/28945/25
+   COURSE  : COMPUTER SCIENCE
+   YEAR    : 2.1*/
+
+
 #include <iostream>
 #include <string>
 using namespace std;
