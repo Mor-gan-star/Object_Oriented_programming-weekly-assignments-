@@ -1,7 +1,14 @@
 /*NAME    : MORGAN NDUNG'U
    REG No. : CT101/G/28945/25
    COURSE  : COMPUTER SCIENCE
-   YEAR    : 2.1*/
+   YEAR    : 2.1
+   
+    
+    This program collects a student's name, age, and exam score.
+                 It then determines admission eligibility based on two criteria:
+                 - Age must be 18 years or older
+                 - Exam score must be 50 or higher
+                 The program displays the student's name and final result.*/
 
    
 #include <iostream>
